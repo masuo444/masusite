@@ -5,7 +5,7 @@ const fetch = require('node-fetch');
 const fs = require('fs');
 
 // Notion設定
-const NOTION_TOKEN = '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';
+const NOTION_TOKEN = '<NOTION_TOKEN>';
 const NOTION_VERSION = '2022-06-28';
 
 const headers = {

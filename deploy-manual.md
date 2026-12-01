@@ -9,7 +9,7 @@
 **接続情報:**
 - ホスト: chrz842959.xsrv.jp
 - ユーザー名: chrz842959
-- パスワード: fgt414414
+- パスワード: <FTP_PASSWORD>
 - ディレクトリ: /home/chrz842959/chrz842959.xsrv.jp/public_html
 
 ### 2. アップロードするファイル
@@ -32,7 +32,7 @@
 1. サーバー管理 > php.ini設定 にアクセス
 2. 環境変数を追加:
    ```
-   NOTION_TOKEN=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
+   NOTION_TOKEN=<NOTION_TOKEN>
    ```
 
 ### 4. 動作確認

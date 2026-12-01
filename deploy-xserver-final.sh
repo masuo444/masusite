@@ -6,7 +6,7 @@ echo "🚀 Xサーバーへの自動デプロイを開始します..."
 # 設定（修正されたホスト名）
 FTP_HOST="sv2119.xserver.jp"  # Xサーバーのホスト名を修正
 FTP_USER="chrz842959"
-FTP_PASS="fgt414414"
+FTP_PASS="<FTP_PASSWORD>"
 FTP_DIR="/home/chrz842959/chrz842959.xsrv.jp/public_html"
 
 # カラー定義
@@ -30,7 +30,7 @@ import sys
 # FTP設定
 ftp_host = "sv2119.xserver.jp"
 ftp_user = "chrz842959"
-ftp_pass = "fgt414414"
+ftp_pass = "<FTP_PASSWORD>"
 ftp_dir = "/home/chrz842959/chrz842959.xsrv.jp/public_html"
 
 def upload_file(ftp, local_path, remote_path):
@@ -133,7 +133,7 @@ echo ""
 echo "📌 重要: Xサーバー管理画面で以下の設定を行ってください:"
 echo "1. サーバー管理 > php.ini設定"
 echo "2. 環境変数を追加:"
-echo "   NOTION_TOKEN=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"
+echo "   NOTION_TOKEN=<NOTION_TOKEN>"
 echo ""
 echo "🌐 サイトURL:"
 echo "   https://chrz842959.xsrv.jp/"
