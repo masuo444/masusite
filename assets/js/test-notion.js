@@ -1,5 +1,5 @@
 // Notion API テスト用スクリプト
-const NOTION_TOKEN = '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';
+const NOTION_TOKEN = '<NOTION_TOKEN>';
 const PAGE_ID = '80f89059d04f4ff8984d01316b57e6a6';
 const BASE_URL = 'https://api.notion.com/v1';
 

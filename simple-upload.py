@@ -14,7 +14,7 @@ def main():
         "ftp.chrz842959.xsrv.jp"
     ]
     ftp_user = "chrz842959"
-    ftp_pass = "fgt414414"
+    ftp_pass = "<FTP_PASSWORD>"
     ftp_dir = "/public_html"  # シンプルなパス
     
     print("🚀 Xサーバーへのアップロードを開始...")
@@ -159,5 +159,5 @@ if __name__ == "__main__":
         print("\n📌 次の手順:")
         print("1. Xサーバー管理画面にログイン")
         print("2. php.ini設定で環境変数を追加:")
-        print("   NOTION_TOKEN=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")
+        print("   NOTION_TOKEN=<NOTION_TOKEN>")
     sys.exit(0 if success else 1)

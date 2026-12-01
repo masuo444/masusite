@@ -112,7 +112,7 @@ echo ""
 echo -e "${YELLOW}📌 重要: Xサーバーの管理画面で以下の設定を行ってください:${NC}"
 echo "1. サーバー管理 > php.ini設定"
 echo "2. 以下の環境変数を追加:"
-echo "   NOTION_TOKEN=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"
+echo "   NOTION_TOKEN=<NOTION_TOKEN>"
 echo ""
 
 # 5. クリーンアップ
