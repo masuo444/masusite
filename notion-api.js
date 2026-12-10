@@ -9,7 +9,7 @@ class NotionBlogAPI {
         // セブ島データベースID（新しいデータベース）
         this.cebuNewDatabaseId = '22163581c6c58071bcebc7244cff2c8a'; // 実際のデータベースID
         // Notionトークンを設定（新しいトークン）
-        this.token = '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';
+        this.token = 'YOUR_NOTION_TOKEN';
         this.headers = {
             'Authorization': `Bearer ${this.token}`,
             'Notion-Version': '2022-06-28',

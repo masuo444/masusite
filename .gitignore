@@ -91,3 +91,6 @@ wordpress/
 
 # Duplicate directories
 masusite3/
+
+# 環境変数ファイル（秘密情報）
+.env*

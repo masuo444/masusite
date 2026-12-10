@@ -29,7 +29,7 @@ class NotionBlogAPI {
         }
         // デフォルトトークン（セキュリティ上は削除推奨）
         console.warn('Notion トークンが環境変数に設定されていません');
-        return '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';
+        return 'YOUR_NOTION_TOKEN';
     }
 
     // ブログデータベースIDを取得
